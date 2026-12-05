@@ -1,0 +1,32 @@
+{
+  "id": "5f8c2940084fbd70a587",
+  "slug": "rss-5f8c2940084fbd70a587",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Approach Above Africa",
+  "source_excerpt": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
+  "source_published_at": "2026-12-02T18:18:09+00:00",
+  "fetched_at": "2026-12-03T07:25:23.946760+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

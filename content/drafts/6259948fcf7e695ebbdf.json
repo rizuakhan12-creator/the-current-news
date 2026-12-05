@@ -1,0 +1,32 @@
+{
+  "id": "6259948fcf7e695ebbdf",
+  "slug": "rss-6259948fcf7e695ebbdf",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Nor’easter Churns Atlantic Waters",
+  "source_excerpt": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+  "source_published_at": "2026-12-01T05:00:00+00:00",
+  "fetched_at": "2026-12-02T02:35:37.054366+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
