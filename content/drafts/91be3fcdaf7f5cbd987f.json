@@ -1,0 +1,32 @@
+{
+  "id": "91be3fcdaf7f5cbd987f",
+  "slug": "rss-91be3fcdaf7f5cbd987f",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+  "source_excerpt": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+  "source_published_at": "2026-12-08T18:00:51+00:00",
+  "fetched_at": "2026-12-09T11:27:04.456979+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

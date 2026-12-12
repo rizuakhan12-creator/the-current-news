@@ -1,0 +1,32 @@
+{
+  "id": "ef14c9bb149e79f3cb9f",
+  "slug": "rss-ef14c9bb149e79f3cb9f",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Rocket Modeler Interactive Simulator",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Modeler Interactive Simulator Model Rocket This simulation was developed at the NASA Glenn Research Center in an effort to foster hands-on, inquiry-based learning in science and math. RocketModeler is a simulator that models the design and flight of a model rocket. The program calculates the weight of the rocket and […]",
+  "source_published_at": "2026-12-11T14:56:47+00:00",
+  "fetched_at": "2026-12-11T15:09:54.189082+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-modeler-interactive-simulator"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

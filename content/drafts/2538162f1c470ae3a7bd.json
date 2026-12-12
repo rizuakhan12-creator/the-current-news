@@ -1,0 +1,32 @@
+{
+  "id": "2538162f1c470ae3a7bd",
+  "slug": "rss-2538162f1c470ae3a7bd",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Major Storm Soaks Southern California",
+  "source_excerpt": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+  "source_published_at": "2026-12-04T05:01:00+00:00",
+  "fetched_at": "2026-12-04T07:56:55.317409+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
