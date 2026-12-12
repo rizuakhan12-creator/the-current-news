@@ -1,0 +1,32 @@
+{
+  "id": "adf3e56cedcfaea5aec7",
+  "slug": "rss-adf3e56cedcfaea5aec7",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "What’s Up: December 2026 Skywatching Tips from NASA",
+  "source_excerpt": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+  "source_published_at": "2026-12-01T17:00:05+00:00",
+  "fetched_at": "2026-12-02T02:35:37.053684+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

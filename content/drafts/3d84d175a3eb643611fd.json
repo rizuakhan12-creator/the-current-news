@@ -1,0 +1,32 @@
+{
+  "id": "3d84d175a3eb643611fd",
+  "slug": "rss-3d84d175a3eb643611fd",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+  "source_excerpt": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
+  "source_published_at": "2026-12-09T18:14:54+00:00",
+  "fetched_at": "2026-12-10T03:04:49.370550+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

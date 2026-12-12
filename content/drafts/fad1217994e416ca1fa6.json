@@ -1,0 +1,32 @@
+{
+  "id": "fad1217994e416ca1fa6",
+  "slug": "rss-fad1217994e416ca1fa6",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Aircraft Translations",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+  "source_published_at": "2026-12-11T17:03:11+00:00",
+  "fetched_at": "2026-12-12T09:37:15.440803+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

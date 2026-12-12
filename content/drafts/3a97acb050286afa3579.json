@@ -1,0 +1,32 @@
+{
+  "id": "3a97acb050286afa3579",
+  "slug": "rss-3a97acb050286afa3579",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Hunting for Hidden Fires in the Amazon",
+  "source_excerpt": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+  "source_published_at": "2026-12-09T05:01:00+00:00",
+  "fetched_at": "2026-12-09T11:27:04.456101+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

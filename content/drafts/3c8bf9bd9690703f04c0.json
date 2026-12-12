@@ -1,0 +1,32 @@
+{
+  "id": "3c8bf9bd9690703f04c0",
+  "slug": "rss-3c8bf9bd9690703f04c0",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Astronaut Installs IROSA",
+  "source_excerpt": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+  "source_published_at": "2026-12-03T15:40:36+00:00",
+  "fetched_at": "2026-12-04T07:56:55.318864+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

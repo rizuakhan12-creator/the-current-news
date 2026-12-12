@@ -1,0 +1,32 @@
+{
+  "id": "2aa7ab82c91cdba3288e",
+  "slug": "rss-2aa7ab82c91cdba3288e",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+  "source_excerpt": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+  "source_published_at": "2026-12-10T16:30:00+00:00",
+  "fetched_at": "2026-12-10T22:48:36.781509+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "1f8f3e71ad687ccff70e",
+  "slug": "rss-1f8f3e71ad687ccff70e",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Roll Motion",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Roll Motion Rotating Rockets In flight, any rocket will rotate about its center of gravity, a point which is the average location of the mass of the rocket. We can define a three-dimensional coordinate system through the center of gravity with each axis of this coordinate system perpendicular to the other […]",
+  "source_published_at": "2026-12-11T14:54:29+00:00",
+  "fetched_at": "2026-12-11T15:09:54.190551+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/roll-motion"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
