@@ -1,0 +1,32 @@
+{
+  "id": "dff91f72ffcd7c4810fb",
+  "slug": "rss-dff91f72ffcd7c4810fb",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "OSIRIS-APEX Sees Earth from a Distance",
+  "source_excerpt": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+  "source_published_at": "2026-12-16T16:45:01+00:00",
+  "fetched_at": "2026-12-16T21:05:30.943625+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

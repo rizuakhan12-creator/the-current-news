@@ -1,0 +1,32 @@
+{
+  "id": "8e62b16d9087d3a39f80",
+  "slug": "rss-8e62b16d9087d3a39f80",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Shades of Autumn and Winter in Japan",
+  "source_excerpt": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+  "source_published_at": "2026-12-02T05:01:00+00:00",
+  "fetched_at": "2026-12-03T07:25:23.947293+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

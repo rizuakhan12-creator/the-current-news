@@ -1,0 +1,32 @@
+{
+  "id": "98ed7ce2fd2c62fad66a",
+  "slug": "rss-98ed7ce2fd2c62fad66a",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Many Shades of Lake Magadi",
+  "source_excerpt": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+  "source_published_at": "2026-12-15T05:01:00+00:00",
+  "fetched_at": "2026-12-15T13:57:42.020178+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

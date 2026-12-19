@@ -1,0 +1,32 @@
+{
+  "id": "5f0fcfbbc6fa768a6fe5",
+  "slug": "rss-5f0fcfbbc6fa768a6fe5",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+  "source_excerpt": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
+  "source_published_at": "2026-12-16T13:16:11+00:00",
+  "fetched_at": "2026-12-16T21:05:30.944007+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "bf676f15a10fa84dc761",
+  "slug": "rss-bf676f15a10fa84dc761",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+  "source_excerpt": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
+  "source_published_at": "2026-12-17T23:11:51+00:00",
+  "fetched_at": "2026-12-18T05:25:56.848201+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

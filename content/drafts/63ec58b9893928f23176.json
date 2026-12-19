@@ -1,0 +1,32 @@
+{
+  "id": "63ec58b9893928f23176",
+  "slug": "rss-63ec58b9893928f23176",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+  "source_excerpt": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
+  "source_published_at": "2026-12-02T20:22:56+00:00",
+  "fetched_at": "2026-12-03T07:25:23.946612+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

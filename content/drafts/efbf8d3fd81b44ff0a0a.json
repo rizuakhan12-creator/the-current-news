@@ -1,0 +1,32 @@
+{
+  "id": "efbf8d3fd81b44ff0a0a",
+  "slug": "rss-efbf8d3fd81b44ff0a0a",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+  "source_excerpt": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+  "source_published_at": "2026-12-09T21:58:09+00:00",
+  "fetched_at": "2026-12-10T03:04:49.369297+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

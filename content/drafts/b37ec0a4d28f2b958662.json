@@ -1,0 +1,32 @@
+{
+  "id": "b37ec0a4d28f2b958662",
+  "slug": "rss-b37ec0a4d28f2b958662",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Record Heat in California’s Coastal Waters",
+  "source_excerpt": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+  "source_published_at": "2026-12-14T05:01:00+00:00",
+  "fetched_at": "2026-12-14T14:10:21.035445+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
