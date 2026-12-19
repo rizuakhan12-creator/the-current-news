@@ -1,0 +1,32 @@
+{
+  "id": "a78d2b622948e4197d99",
+  "slug": "rss-a78d2b622948e4197d99",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Launches Foundation Model to Support Medical Research",
+  "source_excerpt": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+  "source_published_at": "2026-12-01T20:00:48+00:00",
+  "fetched_at": "2026-12-02T02:35:37.053233+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

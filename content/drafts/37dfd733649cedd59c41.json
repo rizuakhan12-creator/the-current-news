@@ -1,0 +1,32 @@
+{
+  "id": "37dfd733649cedd59c41",
+  "slug": "rss-37dfd733649cedd59c41",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+  "source_excerpt": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+  "source_published_at": "2026-12-15T14:49:30+00:00",
+  "fetched_at": "2026-12-16T08:36:10.512422+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "19c03abc2b91a942fc9d",
+  "slug": "rss-19c03abc2b91a942fc9d",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA, Italy to Provide Update on Moon Base Plans",
+  "source_excerpt": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+  "source_published_at": "2026-12-04T15:22:27+00:00",
+  "fetched_at": "2026-12-04T20:53:09.387923+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

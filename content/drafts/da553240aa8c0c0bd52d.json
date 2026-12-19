@@ -1,0 +1,32 @@
+{
+  "id": "da553240aa8c0c0bd52d",
+  "slug": "rss-da553240aa8c0c0bd52d",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Alpenglow Bathes Himalayas in Gold",
+  "source_excerpt": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+  "source_published_at": "2026-11-30T05:01:00+00:00",
+  "fetched_at": "2026-11-30T08:26:34.156318+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

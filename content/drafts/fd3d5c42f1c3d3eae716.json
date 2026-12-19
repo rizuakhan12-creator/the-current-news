@@ -1,0 +1,32 @@
+{
+  "id": "fd3d5c42f1c3d3eae716",
+  "slug": "rss-fd3d5c42f1c3d3eae716",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Hubble Reveals the Darker Side of Star Formation",
+  "source_excerpt": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+  "source_published_at": "2026-12-15T13:25:33+00:00",
+  "fetched_at": "2026-12-15T13:57:42.019547+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

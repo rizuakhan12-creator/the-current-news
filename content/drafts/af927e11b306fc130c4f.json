@@ -1,0 +1,32 @@
+{
+  "id": "af927e11b306fc130c4f",
+  "slug": "rss-af927e11b306fc130c4f",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+  "source_excerpt": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
+  "source_published_at": "2026-12-09T17:33:54+00:00",
+  "fetched_at": "2026-12-10T03:04:49.370768+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

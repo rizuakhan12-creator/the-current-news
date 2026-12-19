@@ -1,0 +1,32 @@
+{
+  "id": "0d745ab9b18514fa9247",
+  "slug": "rss-0d745ab9b18514fa9247",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "EIC: Earth Science Technology Office",
+  "source_excerpt": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+  "source_published_at": "2026-12-18T16:00:00+00:00",
+  "fetched_at": "2026-12-18T22:00:18.184945+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

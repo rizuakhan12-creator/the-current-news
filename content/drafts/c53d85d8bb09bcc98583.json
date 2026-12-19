@@ -1,0 +1,32 @@
+{
+  "id": "c53d85d8bb09bcc98583",
+  "slug": "rss-c53d85d8bb09bcc98583",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+  "source_excerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
+  "source_published_at": "2026-12-06T05:05:00+00:00",
+  "fetched_at": "2026-12-06T20:33:23.808199+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

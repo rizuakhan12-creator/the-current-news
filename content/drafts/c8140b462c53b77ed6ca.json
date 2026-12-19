@@ -1,0 +1,32 @@
+{
+  "id": "c8140b462c53b77ed6ca",
+  "slug": "rss-c8140b462c53b77ed6ca",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+  "source_excerpt": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+  "source_published_at": "2026-12-08T17:49:50+00:00",
+  "fetched_at": "2026-12-09T11:27:04.457229+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "8c83ff723380c8879aa6",
+  "slug": "rss-8c83ff723380c8879aa6",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+  "source_excerpt": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
+  "source_published_at": "2026-12-09T19:26:45+00:00",
+  "fetched_at": "2026-12-10T03:04:49.370173+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

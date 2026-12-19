@@ -1,0 +1,32 @@
+{
+  "id": "e72d6ab27c3d41b7bbbb",
+  "slug": "rss-e72d6ab27c3d41b7bbbb",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "A Greener Anatahan",
+  "source_excerpt": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+  "source_published_at": "2026-12-07T05:00:00+00:00",
+  "fetched_at": "2026-12-07T08:16:37.177327+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

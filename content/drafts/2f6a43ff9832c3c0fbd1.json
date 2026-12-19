@@ -1,0 +1,32 @@
+{
+  "id": "2f6a43ff9832c3c0fbd1",
+  "slug": "rss-2f6a43ff9832c3c0fbd1",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Motion of Free Falling Object",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+  "source_published_at": "2026-12-11T17:04:57+00:00",
+  "fetched_at": "2026-12-12T09:37:15.439625+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

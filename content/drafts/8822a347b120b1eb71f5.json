@@ -1,0 +1,32 @@
+{
+  "id": "8822a347b120b1eb71f5",
+  "slug": "rss-8822a347b120b1eb71f5",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+  "source_excerpt": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
+  "source_published_at": "2026-12-13T16:59:26+00:00",
+  "fetched_at": "2026-12-13T21:40:31.601805+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

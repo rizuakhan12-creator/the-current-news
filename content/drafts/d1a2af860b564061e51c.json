@@ -1,0 +1,32 @@
+{
+  "id": "d1a2af860b564061e51c",
+  "slug": "rss-d1a2af860b564061e51c",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+  "source_excerpt": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
+  "source_published_at": "2026-12-03T18:00:00+00:00",
+  "fetched_at": "2026-12-04T07:56:55.318294+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

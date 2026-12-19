@@ -1,0 +1,32 @@
+{
+  "id": "603bb7fd374f95514f0a",
+  "slug": "rss-603bb7fd374f95514f0a",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Terra’s Parting Shot",
+  "source_excerpt": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+  "source_published_at": "2026-12-17T05:00:00+00:00",
+  "fetched_at": "2026-12-17T05:54:33.469531+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
