@@ -1,0 +1,32 @@
+{
+  "id": "b43c4263ed4f2f839a75",
+  "slug": "rss-b43c4263ed4f2f839a75",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+  "source_excerpt": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+  "source_published_at": "2026-12-22T20:29:55+00:00",
+  "fetched_at": "2026-12-22T23:09:02.763308+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

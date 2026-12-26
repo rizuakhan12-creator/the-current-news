@@ -1,0 +1,32 @@
+{
+  "id": "dd2362fa3babc771e91e",
+  "slug": "rss-dd2362fa3babc771e91e",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Town Hall Schedule at AGU Fall Meeting",
+  "source_excerpt": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
+  "source_published_at": "2026-12-02T17:04:56+00:00",
+  "fetched_at": "2026-12-03T07:25:23.947018+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

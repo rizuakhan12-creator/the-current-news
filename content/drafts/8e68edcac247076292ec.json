@@ -1,0 +1,32 @@
+{
+  "id": "8e68edcac247076292ec",
+  "slug": "rss-8e68edcac247076292ec",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Free Falling Objects",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Free Falling Objects Falling through Vacuum An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=mg\\ \\] Gravitational Acceleration The value of g is 9.8 […]",
+  "source_published_at": "2026-12-11T14:55:55+00:00",
+  "fetched_at": "2026-12-11T15:09:54.189831+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-falling-objects"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

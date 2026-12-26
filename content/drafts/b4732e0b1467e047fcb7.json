@@ -1,0 +1,32 @@
+{
+  "id": "b4732e0b1467e047fcb7",
+  "slug": "rss-b4732e0b1467e047fcb7",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+  "source_excerpt": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+  "source_published_at": "2026-12-18T15:42:24+00:00",
+  "fetched_at": "2026-12-18T22:00:18.185130+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

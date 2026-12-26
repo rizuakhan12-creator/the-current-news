@@ -1,0 +1,32 @@
+{
+  "id": "b7148c0a56c0235e690b",
+  "slug": "rss-b7148c0a56c0235e690b",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Artemis III Crew Inspects Orion",
+  "source_excerpt": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+  "source_published_at": "2026-12-04T17:19:39+00:00",
+  "fetched_at": "2026-12-04T20:53:09.387556+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

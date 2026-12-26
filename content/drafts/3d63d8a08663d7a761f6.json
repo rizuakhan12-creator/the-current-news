@@ -1,0 +1,32 @@
+{
+  "id": "3d63d8a08663d7a761f6",
+  "slug": "rss-3d63d8a08663d7a761f6",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+  "source_excerpt": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+  "source_published_at": "2026-12-18T15:27:54+00:00",
+  "fetched_at": "2026-12-18T22:00:18.185291+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

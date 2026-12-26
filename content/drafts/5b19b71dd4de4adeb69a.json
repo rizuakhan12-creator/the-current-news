@@ -1,0 +1,32 @@
+{
+  "id": "5b19b71dd4de4adeb69a",
+  "slug": "rss-5b19b71dd4de4adeb69a",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Christmas in Low Earth Orbit",
+  "source_excerpt": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+  "source_published_at": "2026-12-23T15:53:02+00:00",
+  "fetched_at": "2026-12-23T22:58:33.181275+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

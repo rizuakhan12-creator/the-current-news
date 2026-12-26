@@ -1,0 +1,32 @@
+{
+  "id": "b3702741fa6ab8b4f656",
+  "slug": "rss-b3702741fa6ab8b4f656",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+  "source_excerpt": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+  "source_published_at": "2026-12-22T22:28:49+00:00",
+  "fetched_at": "2026-12-22T23:09:02.762436+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "afedee5e3567e119b952",
+  "slug": "rss-afedee5e3567e119b952",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "America’s First Homestead Claim",
+  "source_excerpt": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+  "source_published_at": "2026-12-03T05:01:00+00:00",
+  "fetched_at": "2026-12-03T07:25:23.946437+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

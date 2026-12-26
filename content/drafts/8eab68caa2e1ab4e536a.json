@@ -1,0 +1,32 @@
+{
+  "id": "8eab68caa2e1ab4e536a",
+  "slug": "rss-8eab68caa2e1ab4e536a",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+  "source_excerpt": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
+  "source_published_at": "2026-12-15T18:21:41+00:00",
+  "fetched_at": "2026-12-16T08:36:10.511941+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
