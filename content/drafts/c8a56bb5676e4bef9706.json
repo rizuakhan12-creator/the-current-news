@@ -1,0 +1,32 @@
+{
+  "id": "c8a56bb5676e4bef9706",
+  "slug": "rss-c8a56bb5676e4bef9706",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Looks Ahead to Moon Base Mission Control",
+  "source_excerpt": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+  "source_published_at": "2026-12-21T21:05:16+00:00",
+  "fetched_at": "2026-12-22T23:09:02.765151+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

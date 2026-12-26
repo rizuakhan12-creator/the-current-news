@@ -1,0 +1,32 @@
+{
+  "id": "ec0016d9394cb837a26e",
+  "slug": "rss-ec0016d9394cb837a26e",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+  "source_excerpt": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+  "source_published_at": "2026-12-21T05:05:00+00:00",
+  "fetched_at": "2026-12-21T05:43:05.546958+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

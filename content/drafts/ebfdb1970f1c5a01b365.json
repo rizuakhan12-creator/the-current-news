@@ -1,0 +1,32 @@
+{
+  "id": "ebfdb1970f1c5a01b365",
+  "slug": "rss-ebfdb1970f1c5a01b365",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "December 2026 Satellite Puzzler",
+  "source_excerpt": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+  "source_published_at": "2026-12-08T22:08:54+00:00",
+  "fetched_at": "2026-12-09T11:27:04.456581+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "c290bdc2f17e23313a33",
+  "slug": "rss-c290bdc2f17e23313a33",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+  "source_excerpt": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
+  "source_published_at": "2026-12-09T17:30:08+00:00",
+  "fetched_at": "2026-12-10T03:04:49.370952+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

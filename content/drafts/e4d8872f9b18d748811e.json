@@ -1,0 +1,32 @@
+{
+  "id": "e4d8872f9b18d748811e",
+  "slug": "rss-e4d8872f9b18d748811e",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Space Out in the Large Magellanic Cloud",
+  "source_excerpt": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+  "source_published_at": "2026-12-22T15:57:10+00:00",
+  "fetched_at": "2026-12-22T23:09:02.763610+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
