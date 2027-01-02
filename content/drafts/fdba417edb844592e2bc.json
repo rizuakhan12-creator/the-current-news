@@ -1,0 +1,32 @@
+{
+  "id": "fdba417edb844592e2bc",
+  "slug": "rss-fdba417edb844592e2bc",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+  "source_excerpt": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+  "source_published_at": "2026-12-28T20:58:44+00:00",
+  "fetched_at": "2026-12-29T07:10:47.668775+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

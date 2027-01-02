@@ -1,0 +1,32 @@
+{
+  "id": "b7d8e3ee9daa276f51fd",
+  "slug": "rss-b7d8e3ee9daa276f51fd",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+  "source_excerpt": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
+  "source_published_at": "2026-12-08T22:09:10+00:00",
+  "fetched_at": "2026-12-09T11:27:04.456446+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

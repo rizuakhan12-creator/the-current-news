@@ -1,0 +1,32 @@
+{
+  "id": "c836ea4e4beb3a694045",
+  "slug": "rss-c836ea4e4beb3a694045",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Airplane Parts and Function",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+  "source_published_at": "2026-12-11T17:02:03+00:00",
+  "fetched_at": "2026-12-12T09:37:15.441085+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

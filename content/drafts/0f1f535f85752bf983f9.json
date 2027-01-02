@@ -1,0 +1,32 @@
+{
+  "id": "0f1f535f85752bf983f9",
+  "slug": "rss-0f1f535f85752bf983f9",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Sols 5091-5096: The Little Camera That Could",
+  "source_excerpt": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+  "source_published_at": "2026-12-05T00:20:06+00:00",
+  "fetched_at": "2026-12-05T07:49:52.480514+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

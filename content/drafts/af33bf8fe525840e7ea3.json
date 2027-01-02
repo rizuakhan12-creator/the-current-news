@@ -1,0 +1,32 @@
+{
+  "id": "af33bf8fe525840e7ea3",
+  "slug": "rss-af33bf8fe525840e7ea3",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+  "source_excerpt": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+  "source_published_at": "2027-01-01T03:02:03+00:00",
+  "fetched_at": "2027-01-01T06:57:27.686354+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

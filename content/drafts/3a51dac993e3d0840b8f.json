@@ -1,0 +1,32 @@
+{
+  "id": "3a51dac993e3d0840b8f",
+  "slug": "rss-3a51dac993e3d0840b8f",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Counting Down to 2027: Two",
+  "source_excerpt": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+  "source_published_at": "2026-12-30T05:00:00+00:00",
+  "fetched_at": "2026-12-30T06:32:57.836582+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "be37eba32619facd72cc",
+  "slug": "rss-be37eba32619facd72cc",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Awards Program Analysis, Support Services Contract",
+  "source_excerpt": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+  "source_published_at": "2026-12-29T21:05:59+00:00",
+  "fetched_at": "2026-12-30T06:32:57.836799+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

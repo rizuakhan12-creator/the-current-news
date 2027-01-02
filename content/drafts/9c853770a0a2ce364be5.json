@@ -1,0 +1,32 @@
+{
+  "id": "9c853770a0a2ce364be5",
+  "slug": "rss-9c853770a0a2ce364be5",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Data to Discovery Challenge",
+  "source_excerpt": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+  "source_published_at": "2026-12-14T14:44:48+00:00",
+  "fetched_at": "2026-12-15T13:57:42.020808+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

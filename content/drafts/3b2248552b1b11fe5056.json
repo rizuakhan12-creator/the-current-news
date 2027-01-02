@@ -1,0 +1,32 @@
+{
+  "id": "3b2248552b1b11fe5056",
+  "slug": "rss-3b2248552b1b11fe5056",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+  "source_excerpt": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
+  "source_published_at": "2026-12-02T17:55:37+00:00",
+  "fetched_at": "2026-12-03T07:25:23.946892+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

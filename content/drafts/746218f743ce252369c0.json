@@ -1,0 +1,32 @@
+{
+  "id": "746218f743ce252369c0",
+  "slug": "rss-746218f743ce252369c0",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+  "source_excerpt": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+  "source_published_at": "2026-12-18T15:26:35+00:00",
+  "fetched_at": "2026-12-18T22:00:18.185444+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

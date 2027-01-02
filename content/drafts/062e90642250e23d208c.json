@@ -1,0 +1,32 @@
+{
+  "id": "062e90642250e23d208c",
+  "slug": "rss-062e90642250e23d208c",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Updates Exploration Architecture to Align with Space Policy",
+  "source_excerpt": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
+  "source_published_at": "2026-12-17T16:52:46+00:00",
+  "fetched_at": "2026-12-17T22:07:24.276588+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

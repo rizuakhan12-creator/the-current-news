@@ -1,0 +1,32 @@
+{
+  "id": "0f2f42e9fbc3c8aa1676",
+  "slug": "rss-0f2f42e9fbc3c8aa1676",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+  "source_excerpt": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
+  "source_published_at": "2026-12-16T00:30:35+00:00",
+  "fetched_at": "2026-12-16T08:36:10.511661+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

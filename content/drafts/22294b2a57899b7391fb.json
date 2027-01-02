@@ -1,0 +1,32 @@
+{
+  "id": "22294b2a57899b7391fb",
+  "slug": "rss-22294b2a57899b7391fb",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+  "source_excerpt": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+  "source_published_at": "2026-12-16T23:03:19+00:00",
+  "fetched_at": "2026-12-17T05:54:33.469807+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

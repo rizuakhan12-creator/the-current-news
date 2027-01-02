@@ -1,0 +1,32 @@
+{
+  "id": "536ac5ad62ec1611715f",
+  "slug": "rss-536ac5ad62ec1611715f",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Counting Down to 2027: Four",
+  "source_excerpt": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+  "source_published_at": "2026-12-28T05:01:00+00:00",
+  "fetched_at": "2026-12-29T07:10:47.669479+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

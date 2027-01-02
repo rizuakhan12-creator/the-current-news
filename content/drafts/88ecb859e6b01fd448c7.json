@@ -1,0 +1,32 @@
+{
+  "id": "88ecb859e6b01fd448c7",
+  "slug": "rss-88ecb859e6b01fd448c7",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+  "source_excerpt": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
+  "source_published_at": "2026-12-09T19:47:42+00:00",
+  "fetched_at": "2026-12-10T03:04:49.369765+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

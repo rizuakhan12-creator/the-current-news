@@ -1,0 +1,32 @@
+{
+  "id": "ef2f12e31fbdb8c210c3",
+  "slug": "rss-ef2f12e31fbdb8c210c3",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Selects First Vendors for Space Weather Constellation",
+  "source_excerpt": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+  "source_published_at": "2026-12-08T21:00:31+00:00",
+  "fetched_at": "2026-12-09T11:27:04.456706+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "94719f9e9b06464e2b31",
+  "slug": "rss-94719f9e9b06464e2b31",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+  "source_excerpt": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
+  "source_published_at": "2026-12-09T23:16:19+00:00",
+  "fetched_at": "2026-12-10T03:04:49.368915+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

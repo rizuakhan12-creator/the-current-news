@@ -1,0 +1,32 @@
+{
+  "id": "79acbd160b32e63cb3aa",
+  "slug": "rss-79acbd160b32e63cb3aa",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s Hubble Catches an Exploding Star",
+  "source_excerpt": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+  "source_published_at": "2026-12-16T13:06:22+00:00",
+  "fetched_at": "2026-12-16T21:05:30.944166+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

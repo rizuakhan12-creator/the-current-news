@@ -1,0 +1,32 @@
+{
+  "id": "6d2f2473836ab242952f",
+  "slug": "rss-6d2f2473836ab242952f",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Aqua Satellite Eyes Punjab Fires",
+  "source_excerpt": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+  "source_published_at": "2026-12-16T05:01:00+00:00",
+  "fetched_at": "2026-12-16T08:36:10.511293+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

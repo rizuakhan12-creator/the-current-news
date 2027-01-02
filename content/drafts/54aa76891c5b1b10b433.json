@@ -1,0 +1,32 @@
+{
+  "id": "54aa76891c5b1b10b433",
+  "slug": "rss-54aa76891c5b1b10b433",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+  "source_excerpt": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+  "source_published_at": "2026-12-21T20:28:21+00:00",
+  "fetched_at": "2026-12-22T23:09:02.765454+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
