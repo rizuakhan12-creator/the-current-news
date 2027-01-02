@@ -1,0 +1,32 @@
+{
+  "id": "b34eb7acdbec6d3d3715",
+  "slug": "rss-b34eb7acdbec6d3d3715",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Artemis III SLS Short Stack Rolls Out",
+  "source_excerpt": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+  "source_published_at": "2026-12-31T15:38:20+00:00",
+  "fetched_at": "2026-12-31T19:52:22.466985+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "25e507598ef424c67389",
+  "slug": "rss-25e507598ef424c67389",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Counting Down to 2027: Three",
+  "source_excerpt": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+  "source_published_at": "2026-12-29T05:00:00+00:00",
+  "fetched_at": "2026-12-29T07:10:47.668543+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

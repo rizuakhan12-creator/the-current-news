@@ -1,0 +1,32 @@
+{
+  "id": "b399d951cfdba3ab12ca",
+  "slug": "rss-b399d951cfdba3ab12ca",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+  "source_excerpt": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+  "source_published_at": "2026-12-30T19:21:39+00:00",
+  "fetched_at": "2026-12-30T23:43:11.188564+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

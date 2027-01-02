@@ -1,0 +1,32 @@
+{
+  "id": "49595ef8e1c57406ab0d",
+  "slug": "rss-49595ef8e1c57406ab0d",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "A Wet Turnaround for the Four Corners",
+  "source_excerpt": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+  "source_published_at": "2026-12-10T05:01:00+00:00",
+  "fetched_at": "2026-12-10T22:48:36.782277+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

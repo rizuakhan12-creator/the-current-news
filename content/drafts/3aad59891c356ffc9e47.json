@@ -1,0 +1,32 @@
+{
+  "id": "3aad59891c356ffc9e47",
+  "slug": "rss-3aad59891c356ffc9e47",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+  "source_excerpt": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+  "source_published_at": "2026-12-21T21:27:20+00:00",
+  "fetched_at": "2026-12-22T23:09:02.764835+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

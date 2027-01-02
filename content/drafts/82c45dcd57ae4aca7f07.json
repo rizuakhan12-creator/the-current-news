@@ -1,0 +1,32 @@
+{
+  "id": "82c45dcd57ae4aca7f07",
+  "slug": "rss-82c45dcd57ae4aca7f07",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Space Station Festivities",
+  "source_excerpt": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+  "source_published_at": "2026-12-18T17:10:13+00:00",
+  "fetched_at": "2026-12-18T22:00:18.184614+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

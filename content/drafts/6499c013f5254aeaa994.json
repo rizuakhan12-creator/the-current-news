@@ -1,0 +1,32 @@
+{
+  "id": "6499c013f5254aeaa994",
+  "slug": "rss-6499c013f5254aeaa994",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Forces on a Rocket",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Rocket The study of rockets is an excellent way for students to learn the basics of forces and the response of an object to external forces. The motion of an object in response to an external force was first accurately described over 300 years ago by Sir Isaac […]",
+  "source_published_at": "2026-12-11T14:57:54+00:00",
+  "fetched_at": "2026-12-11T15:09:54.188115+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-rocket"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

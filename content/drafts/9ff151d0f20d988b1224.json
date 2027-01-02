@@ -1,0 +1,32 @@
+{
+  "id": "9ff151d0f20d988b1224",
+  "slug": "rss-9ff151d0f20d988b1224",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Snowy Chicago",
+  "source_excerpt": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+  "source_published_at": "2026-12-30T16:33:12+00:00",
+  "fetched_at": "2026-12-30T23:43:11.188875+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "67592bb0a2647cb34dc1",
+  "slug": "rss-67592bb0a2647cb34dc1",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+  "source_excerpt": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+  "source_published_at": "2026-12-16T18:53:01+00:00",
+  "fetched_at": "2026-12-16T21:05:30.943176+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

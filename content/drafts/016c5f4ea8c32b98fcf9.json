@@ -1,0 +1,32 @@
+{
+  "id": "016c5f4ea8c32b98fcf9",
+  "slug": "rss-016c5f4ea8c32b98fcf9",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Northern Coalsack Nebula",
+  "source_excerpt": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
+  "source_published_at": "2026-12-17T17:13:58+00:00",
+  "fetched_at": "2026-12-17T22:07:24.276208+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

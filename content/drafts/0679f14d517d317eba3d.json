@@ -1,0 +1,32 @@
+{
+  "id": "0679f14d517d317eba3d",
+  "slug": "rss-0679f14d517d317eba3d",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Effects of Weathercocking",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Effects of Weathercocking Weathercocking Following the liftoff of a model rocket, it often turns into the wind. This maneuver is called weathercocking and it is caused by aerodynamic forces on the rocket. Wind striking the side of the rocket generates a side force which acts through the center of pressure. For […]",
+  "source_published_at": "2026-12-11T14:55:04+00:00",
+  "fetched_at": "2026-12-11T15:09:54.190066+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-weathercocking"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

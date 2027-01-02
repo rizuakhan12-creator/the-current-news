@@ -1,0 +1,32 @@
+{
+  "id": "83e56548e56db47df0e1",
+  "slug": "rss-83e56548e56db47df0e1",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+  "source_excerpt": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+  "source_published_at": "2026-12-09T19:46:11+00:00",
+  "fetched_at": "2026-12-10T03:04:49.369981+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

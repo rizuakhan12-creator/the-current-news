@@ -1,0 +1,32 @@
+{
+  "id": "fe37be58d3b810d128a0",
+  "slug": "rss-fe37be58d3b810d128a0",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Hubble Spots Sea of Stars",
+  "source_excerpt": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+  "source_published_at": "2026-12-01T16:13:32+00:00",
+  "fetched_at": "2026-12-02T02:35:37.053930+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

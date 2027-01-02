@@ -1,0 +1,32 @@
+{
+  "id": "e09d4a8905607bcfb61c",
+  "slug": "rss-e09d4a8905607bcfb61c",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "NASA Takes Quantum Communications to Skies",
+  "source_excerpt": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
+  "source_published_at": "2026-12-18T19:22:10+00:00",
+  "fetched_at": "2026-12-18T22:00:18.184412+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

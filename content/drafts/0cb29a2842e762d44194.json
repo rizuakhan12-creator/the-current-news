@@ -1,0 +1,32 @@
+{
+  "id": "0cb29a2842e762d44194",
+  "slug": "rss-0cb29a2842e762d44194",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "A Colorful View from the International Space Station",
+  "source_excerpt": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
+  "source_published_at": "2026-12-09T18:50:48+00:00",
+  "fetched_at": "2026-12-10T03:04:49.370357+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

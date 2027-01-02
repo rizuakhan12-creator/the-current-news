@@ -1,0 +1,32 @@
+{
+  "id": "fb59229a4413ba895cb6",
+  "slug": "rss-fb59229a4413ba895cb6",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "LEAP: Legged Exploration Across the Plume",
+  "source_excerpt": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+  "source_published_at": "2026-12-18T15:22:51+00:00",
+  "fetched_at": "2026-12-18T22:00:18.185725+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

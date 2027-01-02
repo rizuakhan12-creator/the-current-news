@@ -1,0 +1,32 @@
+{
+  "id": "62c7702d6462f7141cea",
+  "slug": "rss-62c7702d6462f7141cea",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Rocket Aerodynamics",
+  "source_excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Aerodynamics Aerodynamic Forces Aerodynamic forces are generated and act on a rocket as it flies through the air. Forces are vector quantities having both a magnitude and a direction. The magnitude of the aerodynamic forces depends on the shape, size and velocity of the rocket and some properties of the air through which it flies. By convention, the single aerodynamic […]",
+  "source_published_at": "2026-12-11T14:57:05+00:00",
+  "fetched_at": "2026-12-11T15:09:54.188831+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-aerodynamics"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

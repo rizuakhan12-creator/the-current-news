@@ -1,0 +1,32 @@
+{
+  "id": "e4c0dffd1b89b9df29d8",
+  "slug": "rss-e4c0dffd1b89b9df29d8",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+  "source_excerpt": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
+  "source_published_at": "2026-12-09T02:03:37+00:00",
+  "fetched_at": "2026-12-09T11:27:04.456296+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

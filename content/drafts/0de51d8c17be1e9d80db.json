@@ -1,0 +1,32 @@
+{
+  "id": "0de51d8c17be1e9d80db",
+  "slug": "rss-0de51d8c17be1e9d80db",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+  "source_excerpt": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+  "source_published_at": "2026-12-28T15:25:51+00:00",
+  "fetched_at": "2026-12-29T07:10:47.668955+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

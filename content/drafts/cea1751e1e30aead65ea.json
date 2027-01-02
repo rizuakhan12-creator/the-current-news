@@ -1,0 +1,32 @@
+{
+  "id": "cea1751e1e30aead65ea",
+  "slug": "rss-cea1751e1e30aead65ea",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "2027 and Still Counting",
+  "source_excerpt": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+  "source_published_at": "2027-01-01T05:00:00+00:00",
+  "fetched_at": "2027-01-01T06:57:27.686152+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

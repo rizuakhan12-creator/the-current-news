@@ -1,0 +1,32 @@
+{
+  "id": "13e9d5152012a7e039cf",
+  "slug": "rss-13e9d5152012a7e039cf",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Counting Down to 2027: One",
+  "source_excerpt": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+  "source_published_at": "2026-12-31T05:00:00+00:00",
+  "fetched_at": "2026-12-31T06:25:18.538809+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}

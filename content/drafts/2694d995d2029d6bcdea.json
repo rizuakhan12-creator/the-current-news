@@ -1,0 +1,32 @@
+{
+  "id": "2694d995d2029d6bcdea",
+  "slug": "rss-2694d995d2029d6bcdea",
+  "title": "",
+  "summary": "",
+  "meta_description": "",
+  "author": "",
+  "paragraphs": [],
+  "tags": [],
+  "status": "draft",
+  "content_origin": "rss_manual",
+  "ai_assisted": false,
+  "needs_more_reporting": true,
+  "verification_notes": [
+    "Open the original source and verify each claim.",
+    "Write an original title, summary, description and article body.",
+    "Check text/image rights and all source links before approval."
+  ],
+  "source_title": "Great Egret at NASA Kennedy",
+  "source_excerpt": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
+  "source_published_at": "2026-12-15T16:32:13+00:00",
+  "fetched_at": "2026-12-16T08:36:10.512188+00:00",
+  "category": "Technology",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy"
+    }
+  ],
+  "featured": false,
+  "demo": false
+}
